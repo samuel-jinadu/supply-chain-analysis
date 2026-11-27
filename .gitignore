@@ -7,3 +7,4 @@ DONOTUSE.sql.doc
 NOTES.md
 .ipynb_checkpoints
 .venv
+~*.twbr
