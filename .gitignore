@@ -1,0 +1,10 @@
+push.sh
+project_snapshot.txt
+.vscode
+pack.sh
+superstore_pbix_extracted/
+DONOTUSE.sql.doc
+NOTES.md
+profile_report.txt
+.ipynb_checkpoints
+.venv
