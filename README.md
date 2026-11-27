@@ -141,5 +141,5 @@ This project is licensed under the MIT License—see the [LICENSE](LICENSE) file
 ## 👤 Author
 
 **Samuel**  
-- GitHub: [@your-username](https://github.com/samuel-jinadu)
-- Tableau Public: [Profile](https://public.tableau.com/app/profile/samuel.jinadu)
+- GitHub: [samuel-jinadu](https://github.com/samuel-jinadu)
+- Tableau Public: [samuel.jinadu](https://public.tableau.com/app/profile/samuel.jinadu)
