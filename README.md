@@ -2,7 +2,8 @@
 
 A data analysis project examining inventory management, stockout risk, and supply chain health metrics for a product portfolio. This project combines Python-based data processing with interactive Tableau visualizations to identify at-risk SKUs and optimize inventory decisions.
 
-## 🔗 Live Dashboard
+## Dashboard
+![Supply Chain Analysis Dashboard](Dashboard1.png)
 
 **[View the Interactive Tableau Dashboard](https://public.tableau.com/views/supply-chain-analysis/Dashboard1)**
 
